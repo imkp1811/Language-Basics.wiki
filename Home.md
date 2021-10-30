@@ -2,7 +2,23 @@
 
 
 ## What was the first widely used programming language? 
-Assembly Language appeared in 1949 and soon saw wide use in Electronic Delay Storage Automatic Calculators. The Assembly was a low-level computer   language that simplified the language of machine code ie. the specific instructions necessary to operate a computer.
+Assembly Language appeared in 1949.
+The Assembly was a low-level computer language.
 
 ## What is Programming Language?
 ## What is Unix and Linux?
+
+Ask These Questions to yourself?
+
+# How machine understand language?
+# CAN MACHINES UNDERSTAND LANGUAGE?
+# binary language?
+
+# what is utf-8?
+https://www.youtube.com/watch?v=wgbV6DLVezo
+
+# What is Compiler 
+https://www.youtube.com/watch?v=Vi8npxRMGac
+
+# Difference between Compiler and Interpreter?
+https://www.youtube.com/watch?v=e4ax90XmUBc
