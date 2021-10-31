@@ -16,11 +16,11 @@ The Assembly was a low-level computer language.
 
 ***
 
-# **Google** or **Youtube** Below Questions?
+# **Google** or **YouTube** Below Questions?
 
 ***
 
-###  How machine understand language?
+### How Machine Understand Language?
 ### Can Machine Understand Language?
 ### binary language?
 
