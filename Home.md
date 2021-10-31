@@ -8,17 +8,17 @@ The Assembly was a low-level computer language.
 ## What is Programming Language?
 ## What is Unix and Linux?
 
-Ask These Questions to yourself?
+# Ask These Questions to yourself?
 
-# How machine understand language?
-# CAN MACHINES UNDERSTAND LANGUAGE?
-# binary language?
+###  How machine understand language?
+### CAN MACHINES UNDERSTAND LANGUAGE?
+### binary language?
 
-# what is utf-8?
+###  what is utf-8?
 https://www.youtube.com/watch?v=wgbV6DLVezo
 
-# What is Compiler 
+###  What is Compiler 
 https://www.youtube.com/watch?v=Vi8npxRMGac
 
-# Difference between Compiler and Interpreter?
+###  Difference between Compiler and Interpreter?
 https://www.youtube.com/watch?v=e4ax90XmUBc
