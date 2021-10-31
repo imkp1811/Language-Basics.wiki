@@ -1,12 +1,12 @@
-# Welcome to the Language-Basics
+## Welcome to the Language-Basics
 
 
-## What was the first widely used programming language? 
+### What was the first widely used programming language? 
 Assembly Language appeared in 1949.
 The Assembly was a low-level computer language.
 
-## What is Programming Language?
-## What is Unix and Linux?
+### What is Programming Language?
+### What is Unix and Linux?
 
 # Ask These Questions to yourself?
 
