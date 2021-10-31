@@ -11,7 +11,7 @@ The Assembly was a low-level computer language.
 # Ask These Questions to yourself?
 
 ###  How machine understand language?
-### CAN MACHINES UNDERSTAND LANGUAGE?
+### Can Machine Understand Language?
 ### binary language?
 
 ###  what is utf-8?
