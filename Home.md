@@ -1,4 +1,9 @@
+
+***
+
 # Welcome to the Language-Basics
+
+***
 
 
 ### What was the first widely used programming language? 
@@ -8,7 +13,12 @@ The Assembly was a low-level computer language.
 ### What is Programming Language?
 ### What is Unix and Linux?
 
+
+***
+
 # **Google** or **Youtube** Below Questions?
+
+***
 
 ###  How machine understand language?
 ### Can Machine Understand Language?
