@@ -8,7 +8,7 @@ The Assembly was a low-level computer language.
 ### What is Programming Language?
 ### What is Unix and Linux?
 
-# Ask These Questions to yourself then ***Google*** it or ***Youtube***?
+# **Google** or **Youtube** Below Questions?
 
 ###  How machine understand language?
 ### Can Machine Understand Language?
